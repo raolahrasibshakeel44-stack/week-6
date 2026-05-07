@@ -1,0 +1,151 @@
+.container {
+    width: 100%;
+    max-width: 950px;
+    background-color: white;
+
+}
+
+.sub-card1 {
+    padding: 20px;
+    background-color: white;
+    border-radius: 25px;
+
+
+}
+
+.card1 {
+    border-radius: 25px;
+    padding: 30px;
+    color: white;
+    border: 2px solid;
+    background-color: black;
+    margin: left;
+    padding: 10px;
+    text-align: left;
+}
+
+.box2 {
+    display: flex;
+    padding: 30px;
+    justify-content: space-between;
+
+}
+
+.box1 {
+    display: flex;
+    padding: 30px;
+
+
+}
+
+.card2 {
+    border-radius: 20px;
+    padding: 40px;
+
+    border: 2px solid;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    width: 30x;
+}
+
+.card3 {
+    border-radius: 20px;
+    padding: 20px;
+
+
+    margin-top: -80px;
+    color: black;
+    font-weight: 20px;
+    font-size: 25px;
+
+}
+
+.profile {
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+    margin-right: 250px;
+}
+
+.profile img {
+    width: 70px;
+    height: 70px;
+}
+
+.profile2 {}
+
+.profile2 img {
+    width: 250px;
+    border-radius: 10px;
+
+}
+
+.subTitle {
+    text-align: right;
+    font-size: 14px;
+    color: black;
+
+}
+
+.imageDiv {
+    padding: 20px;
+}
+
+.card4 {
+    border-radius: 20px;
+    color: white;
+    border: 2px solid black;
+    background-color: black;
+    padding: 30px;
+    text-align: left;
+    width: 40;
+    margin: 20px;
+
+}
+
+.card4 p {
+    font-weight: 25px;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.card4 span {
+    text-align: left;
+}
+
+.card5 {
+    border-radius: 20px;
+    padding: 100px;
+    text-align: center;
+    border: 2px solid black;
+    background-color: white;
+
+}
+
+.box3 {
+    display: flex;
+    padding: 50px;
+
+}
+
+.buttom-profile5 {
+    text-align: center;
+    width: 10px;
+    height: 10px;
+    margin-bottom: 60px;
+}
+
+.buttom-profile5 img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50px;
+    margin-left: 250px;
+    margin-top: 5px;
+}
+
+.buttom-profile5 h3 {
+    align-items: center;
+    margin-right: -525px;
+}
